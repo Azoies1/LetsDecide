@@ -85,6 +85,8 @@ serialised to a string.
 
 ### Authentication
 
+- **Keep keys on the server.** A key shipped in browser code is public; see
+  [Security notes](https://github.com/azoies1/letsdecide/blob/HEAD/docs/design.md).
 - **Gemini:** a static API key (`api_key`), sent as `x-goog-api-key`. Create one in
   Google AI Studio. A missing key fails with `InvalidRequest` before anything is sent.
 - **Clef:** an OAuth access token (`access_token`, sent as `Authorization: Bearer`)
@@ -248,8 +250,12 @@ See [docs/dialects.md](https://github.com/azoies1/letsdecide/blob/HEAD/docs/dial
 
 ## JavaScript / TypeScript
 
-The same core compiles to WebAssembly (about 160 KB gzipped) for Node, browsers and
-edge runtimes. The wrapper sends requests with `fetch`.
+The same core compiles to WebAssembly (about 160 KB gzipped) and runs wherever
+`fetch` and WebAssembly exist. The wrapper sends requests with `fetch`.
+
+> **Keep keys on the server.** An API key in client-side code is public. Use
+> this from your backend (Node, serverless or edge) and have your React, Angular
+> or other frontend call your own endpoint.
 
 ```js
 import { Client } from "letsdecide";

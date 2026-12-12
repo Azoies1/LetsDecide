@@ -5,7 +5,12 @@ is Rust compiled to WebAssembly (about 160 KB gzipped); it builds the HTTP reque
 and parses the reply, and `fetch` sends it. You call providers directly with
 your own keys. There is no gateway.
 
-Works in Node, browsers and edge runtimes. Includes TypeScript types.
+Runs wherever `fetch` and WebAssembly exist (Node and edge runtimes).
+Includes TypeScript types.
+
+> **Keep keys on the server.** An API key in client-side code is public. Call
+> providers from your backend (Node, serverless or edge) and have your frontend
+> call your own endpoint.
 
 ## Install
 

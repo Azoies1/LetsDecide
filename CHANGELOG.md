@@ -15,6 +15,9 @@ All notable changes to this project are documented here. The format follows
 - JS: `letsdecide/wasm` export of the `.wasm` file, so bundlers that respect
   `exports` (Wrangler, esbuild) can import it. README: Cloudflare Workers setup.
 
+### Changed
+- Docs: JS/TS and main README now warn that API keys must stay server-side, and no longer advertise browser use.
+
 ## [0.3.0] - 2026-11-21
 
 ### Added
