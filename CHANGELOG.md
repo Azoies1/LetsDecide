@@ -6,6 +6,8 @@ All notable changes to this project are documented here. The format follows
 
 ## [Unreleased]
 
+## [0.3.1] - 2026-12-12
+
 ### Fixed
 - JS: `fetch` is now called unbound. Cloudflare Workers (workerd) threw
   "Illegal invocation" because the default `globalThis.fetch` was called as a
@@ -14,6 +16,9 @@ All notable changes to this project are documented here. The format follows
 ### Added
 - JS: `letsdecide/wasm` export of the `.wasm` file, so bundlers that respect
   `exports` (Wrangler, esbuild) can import it. README: Cloudflare Workers setup.
+
+### Changed
+- Docs: JS/TS and main README now warn that API keys must stay server-side, and no longer advertise browser use.
 
 ## [0.3.0] - 2026-11-21
 
@@ -127,5 +132,6 @@ All notable changes to this project are documented here. The format follows
 - Image input.
 - Golden fixtures for every provider.
 
-[Unreleased]: https://github.com/azoies1/letsdecide/compare/v0.3.0...HEAD
+[Unreleased]: https://github.com/azoies1/letsdecide/compare/v0.3.1...HEAD
+[0.3.1]: https://github.com/azoies1/letsdecide/compare/v0.3.0...v0.3.1
 [0.3.0]: https://github.com/azoies1/letsdecide/releases/tag/v0.3.0
